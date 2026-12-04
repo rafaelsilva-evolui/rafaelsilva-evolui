@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="Banner%20Tech%20Roxo%20de%20Rafael%20Silva.png"
+    src="Banner.png"
     width="100%"
     alt="Rafael Silva - Desenvolvedor de Software"
   >
