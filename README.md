@@ -2,13 +2,11 @@
   <img src="./Banner.png" width="100%" alt="Rafael Silva">
 </p>
 
-# Sobre mim
-
 **Desenvolvedor de Software @ Evolui Tecnologia**
 
 Java · Spring Boot · Angular · Vaadin · Oracle · PostgreSQL · Inteligência Artificial
 
-## 👨‍💻 Sobre mim
+## Sobre mim
 
 Sou desenvolvedor de software na **Evolui Tecnologia**, onde trabalho no desenvolvimento, evolução e manutenção de sistemas voltados à **gestão pública**.
 
