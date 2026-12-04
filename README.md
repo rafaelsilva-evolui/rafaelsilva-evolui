@@ -46,10 +46,6 @@ Minha experiência profissional está concentrada em sistemas de gestão públic
 - Java
 - Spring Boot
 
-**Frontend**
-- Angular
-- Vaadin
-
 **Banco de dados**
 - Oracle
 - PostgreSQL
@@ -66,18 +62,6 @@ Minha experiência profissional está concentrada em sistemas de gestão públic
 - Git
 - GitHub
 - IntelliJ IDEA
-
-## 🚀 Objetivos de aprendizado
-
-Estou direcionando meus estudos para ampliar minha atuação em engenharia de inteligência artificial, com foco em:
-
-- Python aplicado à Inteligência Artificial.
-- Large Language Models (LLMs).
-- Desenvolvimento e arquitetura de agentes de IA.
-- RAG e bancos de dados vetoriais.
-- Integração de modelos de IA com APIs e aplicações.
-- MCP e ferramentas para agentes.
-- Automação de processos utilizando IA.
 
 Acredito na combinação entre engenharia de software e inteligência artificial para desenvolver soluções cada vez mais inteligentes, eficientes e escaláveis.
 
