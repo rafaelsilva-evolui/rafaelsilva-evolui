@@ -1,4 +1,8 @@
-# 👋 Olá, eu sou o Rafael Pereira!
+<p align="center">
+  <img src="assets/banner.png" width="100%" alt="Rafael Silva - Desenvolvedor de Software">
+</p>
+
+# Sobre mim
 
 **Desenvolvedor de Software @ Evolui Tecnologia**
 
