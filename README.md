@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="assets/banner.png" width="100%" alt="Rafael Silva - Desenvolvedor de Software">
+  <img
+    src="Banner%20Tech%20Roxo%20de%20Rafael%20Silva.png"
+    width="100%"
+    alt="Rafael Silva - Desenvolvedor de Software"
+  >
 </p>
 
 # Sobre mim
