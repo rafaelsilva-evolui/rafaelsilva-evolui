@@ -1,10 +1,8 @@
-<p align="center">
-  <img
-    src="Banner.png"
-    width="100%"
-    alt="Rafael Silva - Desenvolvedor de Software"
-  >
-</p>
+<img
+  src="Banner.png"
+  width="100%"
+  alt="Rafael Silva - Desenvolvedor de Software"
+>
 
 # Sobre mim
 
