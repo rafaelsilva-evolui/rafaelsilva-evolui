@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./Banner.png" width="100%" alt="Rafael Silva - Desenvolvedor de Software">
+  <img src="./Banner.png" width="100%" alt="Rafael Silva">
 </p>
 
 # Sobre mim
